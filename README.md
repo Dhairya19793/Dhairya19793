@@ -4,7 +4,7 @@
 
 ### First-Year Computer Science Student · Cal Poly San Luis Obispo · Class of 2030
 
-**I build software, machine learning, and data systems that work under real conditions.**
+**I build software, AI, and quantitative systems, and I test them against real data.**
 
 ![Available](https://img.shields.io/badge/Available-Summer%202027-1fa56b?style=for-the-badge)
 ![CPT](https://img.shields.io/badge/CPT--Eligible-F--1%20Student-0b4f5c?style=for-the-badge)
@@ -20,15 +20,15 @@
 
 ## 👋 About
 
-First-year Computer Science student at **Cal Poly San Luis Obispo**, building across software engineering, applied machine learning, data analytics, and backend systems. My experience spans healthcare AI, quantitative research, finance, clinical operations, and backend development, plus a **published research paper** on household energy analytics.
+First-year Computer Science student at **Cal Poly San Luis Obispo**, building across software engineering, computer vision, applied machine learning, backend systems, and quantitative research tools. My experience spans healthcare AI, quantitative research, and backend development, plus a **published research paper** on household energy analytics.
 
-I shipped **StudyBuddy**, a full-stack Flask and Supabase platform, at the Cal Poly CodeBox Hackathon, and built **Jarvis**, an offline AI voice assistant. I have worked across India, Singapore, and the UAE, including remote collaboration with UK-headquartered teams.
+I won **3rd place and Best Use of AI among 300+ participants** at the CPVC x CPE x OCOB Hackathon with **StageSight**, fine-tuned a **YOLO object detector** in undergraduate computer vision research at Cal Poly, and built **Range** and **Folio**, two quantitative finance tools. I have worked across India, Singapore, and the UAE.
 
 | | |
 |---|---|
 | 🎓 **Studying** | B.S. Computer Science, Cal Poly SLO (Aug 2026 to May 2030) |
 | 📅 **Available** | Summer 2027 internships, CPT-Eligible F-1 Student |
-| 🔬 **Interests** | Applied ML, backend systems, data and quantitative analysis |
+| 🔬 **Interests** | Computer vision, applied ML, backend systems, quantitative research |
 | 📫 **Contact** | dhairya2277@gmail.com |
 
 ---
@@ -40,6 +40,8 @@ I shipped **StudyBuddy**, a full-stack Flask and Supabase platform, at the Cal P
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
@@ -48,29 +50,44 @@ I shipped **StudyBuddy**, a full-stack Flask and Supabase platform, at the Cal P
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 
 | Area | Skills |
 |---|---|
-| **Languages** | Python, Java, C, SQL, JavaScript, Scratch |
-| **Concepts** | Object-Oriented Programming, Data Structures, Algorithms |
-| **Software Development** | Software design, coding standards, debugging, testing, software maintenance, technical documentation, Git |
-| **Frameworks & Backend** | Flask, Supabase, SQLite, MySQL, PostgreSQL, REST APIs, relational data modeling |
-| **AI / ML** | pandas, NumPy, scikit-learn, statsmodels, EDA, regression, classification, time series forecasting |
-| **Quantitative & Finance** | Financial Modeling, Valuation, Statistical Analysis, Business Finance Foundations |
-| **Tools & Platforms** | Git, GitHub, Linux, Excel, Access, Tableau (basic), R (basic), Whisper, Ollama, Filmora, Clipchamp |
+| **Languages** | Python, Java, C, SQL, JavaScript, TypeScript, HTML, CSS |
+| **Concepts** | Object-Oriented Programming, Data Structures, Algorithms, Unit Testing, Debugging |
+| **Backend & Cloud** | Node.js, Flask, REST APIs, Supabase (Auth, Storage), PostgreSQL, MySQL, SQLite, Row-Level Security, CI with GitHub Actions, Render |
+| **AI / ML & Vision** | Machine Learning, Computer Vision, Object Detection, Instance Segmentation, Ultralytics YOLO, MediaPipe, scikit-learn, Logistic Regression, Random Forest, LLMs (Llama 3, OpenAI API), Speech Recognition (Whisper), Google Colab (GPU) |
+| **Data & Statistics** | pandas, NumPy, statsmodels, Time Series Forecasting, Regression, Probability, Statistical Analysis, Exploratory Data Analysis |
+| **Quantitative Finance** | Monte Carlo Simulation, Bootstrapping, Geometric Brownian Motion, Value at Risk, Expected Shortfall, Drawdown, Backtesting, Walk-Forward Validation, Brier Score, Transaction Cost Modeling, Financial Modeling |
+| **Tools & Platforms** | Git, GitHub, Linux, Excel, Tableau (basic), R (basic), Ollama |
 | **Spoken Languages** | English (Fluent), Hindi (Fluent), Gujarati (Native), Arabic (Conversational) |
 
 ---
 
 ## 🚀 Featured Projects
 
+### 🎤 [StageSight](https://stagesight-web.onrender.com/) | CPVC x CPE x OCOB Hackathon
+`Node.js` `Supabase` `OpenAI API` `MediaPipe` · Nov 2026 · [Live Demo](https://stagesight-web.onrender.com/)
+- **3rd place and Best Use of AI** among 300+ participants. Built the web app for an AI presentation coach in a team of four (teammates built the iOS app): browser recording, private user accounts, OpenAI transcription and AI coaching reports.
+- Added on-device **MediaPipe** face and object detection and **Supabase row-level security** for private storage, with automated backend tests, deployed on Render.
+
+### 📊 [Range](https://range-quant-research.onrender.com/) | Quantitative Market Research Tool
+`Python` `JavaScript` `Monte Carlo` · Nov 2026 · [Live Demo](https://range-quant-research.onrender.com/)
+- Built a **Monte Carlo tool** simulating 5,000 price paths for stocks, metal futures and cryptocurrencies, comparing historical bootstrap, block bootstrap and geometric Brownian motion models.
+- Quantified risk with **value at risk, expected shortfall and drawdown**, validated forecasts with walk-forward tests and Brier scores, and tested a rule-based strategy against buy-and-hold net of costs.
+
+### 📈 [Folio](https://folio-quant-backtester.onrender.com/) | Quantitative Backtesting Platform
+`Python` `JavaScript` `Walk-Forward Testing` · Nov 2026 · [Live Demo](https://folio-quant-backtester.onrender.com/)
+- Built a **backtesting platform** for moving-average crossover strategies with rolling walk-forward parameter selection, benchmarking return and maximum drawdown against buy-and-hold.
+- Modeled **fees, bid-ask spread and slippage**, grouped results by trend and volatility regime, generated PDF research reports, and covered the engine with a unit test suite.
+
 ### 📚 [StudyBuddy](https://studybuddy-calpoly.bolt.host/) | Cal Poly CodeBox Hackathon
-`Flask` `Supabase` `Full-Stack` · Sep 2026 · [Live Demo](https://studybuddy-calpoly.bolt.host/)
-- Built a full-stack study coordination platform matching students into private Study Pods by course, topic, availability, and study style, using Flask for matching logic and Supabase for real-time, privacy-protected data.
-- Presented at the Cal Poly CodeBox Hackathon. Shipped a deployed web app spanning Course Hubs, Study Requests, and a Solo Workspace.
+`TypeScript` `Expo` `Supabase` · Sep 2026 · [Live Demo](https://studybuddy-calpoly.bolt.host/)
+- Co-built with a team of four a **peer-study platform** with Course Hubs, private Study Pods and Supabase Realtime.
 
 ### 🎙️ Jarvis, Offline AI Voice Assistant
 `Python` `Whisper` `Ollama (Llama 3)` · May 2026
@@ -104,6 +121,7 @@ I shipped **StudyBuddy**, a full-stack Flask and Supabase platform, at the Cal P
 
 | When | Role | Where |
 |---|---|---|
+| Nov 2026 to Present | **Undergraduate Researcher, Computer Vision** | Cal Poly, San Luis Obispo, CA |
 | Jun 2026 to Jul 2026 | **AI in Healthcare Research Intern** | Pharmint Pte Ltd, Remote (Singapore) |
 | Jun 2025 | **Research Author** | Researchory, Remote Research Program |
 | Mar 2025 to Apr 2025 | **Research Mentee, Quantitative Analysis** | CSPIT, CHARUSAT, Remote (India) |
@@ -111,6 +129,10 @@ I shipped **StudyBuddy**, a full-stack Flask and Supabase platform, at the Cal P
 | Aug 2024 | **Clinical Observer** | Medeor Hospital, Abu Dhabi, UAE |
 | Jul 2024 | **Finance & Banking Intern** | Grey Sells, Dubai, UAE |
 | Jul 2023 to Aug 2023 | **Python Intern** | BizzAppDev Systems Pvt. Ltd., Remote (India) |
+
+### 👁️ Undergraduate Researcher, Computer Vision | Cal Poly
+- Built and fine-tuned a custom **YOLO object detector** on a self-curated 140-image multi-class dataset with YOLO-format labels and separate training, validation and held-out test sets, trained on an NVIDIA T4 GPU in Google Colab.
+- Reached **0.943 mAP50-95 and 1.000 recall** on a small held-out test set, and built real-time object detection and instance segmentation pipelines in Python, benchmarking speed on webcam and video input.
 
 ### 🧬 AI in Healthcare Research Intern | Pharmint Pte Ltd
 - Completed a 6-week internship in predictive modeling and biomarker discovery in cancer transcriptomics, mentored by a computational biologist.
@@ -256,6 +278,6 @@ B.S. Computer Science | First-Year Computer Science Student
 
 📫 **dhairya2277@gmail.com** &nbsp;|&nbsp; [Portfolio](https://dhairya19793.github.io) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/dhairya-prajapati-082a08357/) &nbsp;|&nbsp; [GitHub](https://github.com/Dhairya19793)
 
-*Open to Summer 2027 software engineering, AI/ML, backend, and data internships.*
+*Open to Summer 2027 software engineering, AI/ML, backend, and quantitative internships.*
 
 </div>
